@@ -15,7 +15,6 @@ ClientController::~ClientController()
     cleanupClients(m_cachedClients);
 }
 
-// Opérations CRUD
 Client* ClientController::createClient(const QString& nom, const QString& prenom, const QString& email,
                                       const QString& telephone, const QString& adresse, const QString& ville,
                                       const QString& codePostal, Client::Statut statut)
